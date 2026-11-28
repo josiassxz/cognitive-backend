@@ -1,8 +1,54 @@
 {
  "_": "Falas que o Kokoro pronuncia mal: o que a voz deve dizer (say) e/ou a velocidade. O texto na tela não muda.",
- "What boy?": {"say": "What, boy?", "speed": 0.9},
- "Ha! I meant music. Do you play anything?": {"say": "Ha! I meant, music. Do you play anything?", "speed": 0.95},
- "Hello, Biscuit! Good boy! What is it, Mr. Hughes?": {"say": "Hello, Biscuit! Good, boy! What is it, Mr. Hughes?", "speed": 0.95},
- "No, nothing.": {"say": "No. Nothing."},
- "No, nothing yet.": {"say": "No. Nothing yet."}
+ "What boy?": {
+  "say": "What, boy?",
+  "speed": 0.9
+ },
+ "Ha! I meant music. Do you play anything?": {
+  "say": "Ha! I meant, music. Do you play anything?",
+  "speed": 0.95
+ },
+ "Hello, Biscuit! Good boy! What is it, Mr. Hughes?": {
+  "say": "Hello, Biscuit! Good, boy! What is it, Mr. Hughes?",
+  "speed": 0.95
+ },
+ "No, nothing.": {
+  "say": "No. Nothing."
+ },
+ "No, nothing yet.": {
+  "say": "No. Nothing yet."
+ },
+ "Almeida. Huh.": {
+  "say": "Al may da. Huh."
+ },
+ "Almeida. And here's the cash.": {
+  "say": "Al-meida. And here's the cash.",
+  "speed": 0.9
+ },
+ "Half past what?": {
+  "say": "Half past... what?"
+ },
+ "Nobody. It was out of tune.": {
+  "say": "Nobody! It was out of tune."
+ },
+ "Say cheese!": {
+  "say": "Say, cheese!",
+  "speed": 0.95
+ },
+ "Yes. Are you Walt? Dot sent us.": {
+  "say": "Yes! Are you, Walt? Dot sent us."
+ },
+ "Sure. Wow, this room is tiny!": {
+  "say": "Sure. Wow! This room is tiny!"
+ },
+ "Cars? No, I came by train.": {
+  "say": "Cars? No! I came by train."
+ },
+ "Thanks. Right. Deep breath. Here goes.": {
+  "say": "Thanks. Right. Deep breath. Here goes.",
+  "speed": 0.9
+ },
+ "I never ask who. I'm not an owl.": {
+  "say": "I never ask, who. I'm not an owl."
+ }
 }
