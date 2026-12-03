@@ -177,6 +177,25 @@ talkRouter.get(
 
 const AMBIENCE = (name: string | undefined) => (name ? signMediaUrl(`talk/ambience/${name}.mp3`) : null);
 
+// As situações avulsas foram escritas sem lugar: o lugar (cenário e som ambiente) vem daqui.
+const SITUATION_PLACE: Record<string, string> = {
+  'ordering-at-a-cafe': 'cafe', 'asking-for-directions': 'street', 'hotel-check-in': 'hotel',
+  'dinner-at-a-restaurant': 'restaurant', 'buying-a-jacket': 'shop', 'at-the-airport': 'airport',
+  'at-the-doctor': 'clinic', 'job-interview': 'office', 'the-witness': 'police', 'the-team-meeting': 'court',
+  'at-the-pharmacy': 'clinic', 'a-phone-call-booking': 'phone', 'returning-a-faulty-item': 'shop', 'renting-a-flat': 'home',
+};
+// Lugares com cenário ilustrado (talk-tts/scenes.py); os outros usam o cenário de um parecido.
+const SCENES = new Set([
+  'airport', 'beach', 'boat', 'cafe', 'campus', 'car', 'clinic', 'court', 'farm', 'festival', 'garage', 'home', 'hotel',
+  'kitchen', 'library', 'market', 'nature', 'office', 'park', 'phone', 'police', 'pub', 'restaurant', 'shop', 'stage',
+  'station', 'street', 'studio', 'train',
+]);
+const SCENE_ALIAS: Record<string, string> = { party: 'home', gym: 'studio', bank: 'office', museum: 'library' };
+const SCENE = (place: string | undefined) => {
+  const name = place && (SCENES.has(place) ? place : SCENE_ALIAS[place]);
+  return name ? { sceneUrl: signMediaUrl(`talk/scenes/${name}.webp`), sceneFrontUrl: signMediaUrl(`talk/scenes/${name}-front.webp`) } : { sceneUrl: null, sceneFrontUrl: null };
+};
+
 /** Troca as chaves de mídia por URLs assinadas (falas, opções nas duas vozes, reações e "nudges"). */
 function signDialogue(d: TalkDialogueDef) {
   const sign = <T extends TalkDialogueLine>(l: T): T => ({ ...l, audio: signMediaUrl(l.audio) });
@@ -196,7 +215,10 @@ function signDialogue(d: TalkDialogueDef) {
     ]),
   );
   const nudges = Object.fromEntries(Object.entries(d.nudges ?? {}).map(([k, list]) => [k, list.map(sign)]));
-  return { ...d, nodes, nudges, ambienceUrl: AMBIENCE(d.ambience) };
+  const place = d.place ?? SITUATION_PLACE[d.slug];
+  // som ambiente das situações: o do lugar (sala de reunião soa como escritório; telefone, como casa)
+  const ambience = d.ambience ?? (d.place || !place ? undefined : ({ court: 'office', phone: 'home' } as Record<string, string>)[place] ?? place);
+  return { ...d, place, nodes, nudges, ambienceUrl: AMBIENCE(ambience), ...SCENE(place) };
 }
 
 talkRouter.get(

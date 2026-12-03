@@ -11,7 +11,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "w": {
     "name": "Emma",
-    "role": "Atendente"
+    "role": "Atendente",
+    "gender": "f"
    }
   },
   "start": "c1",
@@ -495,7 +496,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "m": {
     "name": "George",
-    "role": "Morador de Londres"
+    "role": "Morador de Londres",
+    "gender": "m"
    }
   },
   "start": "d1",
@@ -864,7 +866,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "r": {
     "name": "Sophie",
-    "role": "Recepcionista"
+    "role": "Recepcionista",
+    "gender": "f"
    }
   },
   "start": "h1",
@@ -1294,7 +1297,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "w": {
     "name": "Marco",
-    "role": "Garçom"
+    "role": "Garçom",
+    "gender": "m"
    }
   },
   "start": "r1",
@@ -1820,7 +1824,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "s": {
     "name": "Lily",
-    "role": "Vendedora"
+    "role": "Vendedora",
+    "gender": "f"
    }
   },
   "start": "s1",
@@ -2216,11 +2221,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "a": {
     "name": "Daniel",
-    "role": "Atendente da companhia"
+    "role": "Atendente da companhia",
+    "gender": "m"
    },
    "o": {
     "name": "Officer Sarah",
-    "role": "Agente de segurança"
+    "role": "Agente de segurança",
+    "gender": "f"
    }
   },
   "start": "a1",
@@ -2656,11 +2663,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "r": {
     "name": "Alice",
-    "role": "Recepcionista"
+    "role": "Recepcionista",
+    "gender": "f"
    },
    "d": {
     "name": "Dr. Patel",
-    "role": "Médica"
+    "role": "Médica",
+    "gender": "f"
    }
   },
   "start": "m1",
@@ -3082,11 +3091,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "r": {
     "name": "Rachel",
-    "role": "Recrutadora (RH)"
+    "role": "Recrutadora (RH)",
+    "gender": "f"
    },
    "t": {
     "name": "Tom",
-    "role": "Gerente de vendas"
+    "role": "Gerente de vendas",
+    "gender": "m"
    }
   },
   "start": "j1",
@@ -3548,11 +3559,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "o": {
     "name": "Officer Ruiz",
-    "role": "Policial"
+    "role": "Policial",
+    "gender": "f"
    },
    "h": {
     "name": "Detective Harris",
-    "role": "Detetive"
+    "role": "Detetive",
+    "gender": "m"
    }
   },
   "start": "p1",
@@ -3939,11 +3952,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "l": {
     "name": "Linda",
-    "role": "Gerente de projeto"
+    "role": "Gerente de projeto",
+    "gender": "f"
    },
    "k": {
     "name": "Kevin",
-    "role": "Colega de equipe"
+    "role": "Colega de equipe",
+    "gender": "m"
    }
   },
   "start": "w1",
@@ -4338,7 +4353,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "p": {
     "name": "Grace",
-    "role": "Farmacêutica"
+    "role": "Farmacêutica",
+    "gender": "f"
    }
   },
   "start": "p1",
@@ -4878,7 +4894,8 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "h": {
     "name": "Jake",
-    "role": "Atendente do restaurante"
+    "role": "Atendente do restaurante",
+    "gender": "m"
    }
   },
   "start": "b1",
@@ -5554,11 +5571,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "e": {
     "name": "Megan",
-    "role": "Atendente da loja"
+    "role": "Atendente da loja",
+    "gender": "f"
    },
    "m": {
     "name": "Oliver",
-    "role": "Gerente da loja"
+    "role": "Gerente da loja",
+    "gender": "m"
    }
   },
   "start": "r1",
@@ -6151,11 +6170,13 @@ export const TALK_DIALOGUES: TalkDialogueDef[] = [
   "cast": {
    "a": {
     "name": "James",
-    "role": "Corretor de imóveis"
+    "role": "Corretor de imóveis",
+    "gender": "m"
    },
    "t": {
     "name": "Chloe",
-    "role": "Inquilina atual"
+    "role": "Inquilina atual",
+    "gender": "f"
    }
   },
   "start": "f1",

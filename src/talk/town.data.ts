@@ -66,17 +66,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "e": {
       "name": "Emma",
       "role": "Dona do Corner Café",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "s": {
       "name": "Sam",
       "role": "Irmão da Emma",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -869,12 +872,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "h": {
       "name": "Mr. Hughes",
       "role": "Vizinho do nº 14",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -1428,12 +1433,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Ravi",
       "role": "Dono da loja da esquina",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -2215,17 +2222,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Maggie",
       "role": "Editora-chefe do Gazette",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "k": {
       "name": "Kevin",
       "role": "Fotógrafo do Gazette",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -2841,12 +2851,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "o": {
       "name": "Officer Ruiz",
       "role": "Policial da cidade",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -3548,17 +3560,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "l": {
       "name": "Leo",
       "role": "Músico de rua, amigo do Sam",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "h": {
       "name": "Mr. Hughes",
       "role": "Vizinho do nº 14",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -4166,22 +4181,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "k": {
       "name": "Kevin",
       "role": "Fotógrafo do Gazette",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "e": {
       "name": "Emma",
       "role": "Dona do Corner Café",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "s": {
       "name": "Sam",
       "role": "Irmão da Emma",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -4892,32 +4911,38 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Maggie",
       "role": "Editora-chefe do Gazette",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "e": {
       "name": "Emma",
       "role": "Dona do Corner Café",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "s": {
       "name": "Sam",
       "role": "Irmão da Emma",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "o": {
       "name": "Officer Ruiz",
       "role": "Policial da cidade",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "h": {
       "name": "Mr. Hughes",
       "role": "Vizinho do nº 14",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -5734,17 +5759,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua amiga brasileira em Londres",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "o": {
       "name": "Owen",
       "role": "Atendente do balcão de bagagens",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -6413,17 +6441,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Dev",
       "role": "Funcionário do metrô",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "g": {
       "name": "Gloria",
       "role": "Passageira que adora teatro",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -7010,12 +7041,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "j": {
       "name": "Jake",
       "role": "Recepcionista do hostel",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -7551,17 +7584,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Tariq",
       "role": "Vendedor de macarrão",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "r": {
       "name": "Rosie",
       "role": "Dona da barraca de maçãs",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -8123,22 +8159,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "z": {
       "name": "Zoe",
       "role": "Passeadora de cães",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "x": {
       "name": "Reg",
       "role": "Motorista do ônibus 24",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "b": {
       "name": "Bia",
       "role": "Sua amiga brasileira em Londres",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -8772,17 +8812,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Mabel",
       "role": "Livreira da Owl and Quill",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "o": {
       "name": "Owen",
       "role": "Atendente do balcão de bagagens",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -9371,17 +9414,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Atendente da bilheteria",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "g": {
       "name": "Gloria",
       "role": "Passageira que adora teatro",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -9950,22 +9996,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Stan",
       "role": "Porteiro da entrada dos artistas",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "e": {
       "name": "Edmund",
       "role": "O dono da outra mala",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "b": {
       "name": "Bia",
       "role": "Sua amiga brasileira em Londres",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -10768,17 +10818,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "w": {
       "name": "Mr. Boone",
       "role": "Cliente quieto de chapéu cinza",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -11431,22 +11484,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Chuck",
       "role": "Dono do truck rival, Smoke King",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "w": {
       "name": "Mr. Boone",
       "role": "Cliente quieto de chapéu cinza",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -12044,17 +12101,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "t": {
       "name": "Tasha",
       "role": "Técnica de geladeiras",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -12681,22 +12741,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "l": {
       "name": "Linda",
       "role": "Cliente exigente",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "w": {
       "name": "Mr. Boone",
       "role": "Cliente de todo dia",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -13363,17 +13427,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dale",
       "role": "Fornecedor sempre atrasado",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -13933,27 +14000,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Chuck",
       "role": "Dono do truck rival, Smoke King",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "j": {
       "name": "Tyler",
       "role": "Blogueiro de comida",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "w": {
       "name": "Mr. Boone",
       "role": "Cliente de todo dia",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -14532,22 +14604,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Chuck",
       "role": "Dono do truck rival, Smoke King",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "w": {
       "name": "Mr. Boone",
       "role": "Cliente de todo dia",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -15252,37 +15328,44 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Bia",
       "role": "Sua prima e sócia",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Chuck",
       "role": "Dono do truck rival, Smoke King",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "l": {
       "name": "Linda",
       "role": "Cliente exigente",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "w": {
       "name": "Mr. Boone",
       "role": "Cliente de todo dia",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "j": {
       "name": "Tyler",
       "role": "Blogueiro de comida",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Organizadora do festival",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -16203,12 +16286,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -16856,17 +16941,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "d": {
       "name": "Dot",
       "role": "Dona da lanchonete",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -17612,17 +17700,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "w": {
       "name": "Walt",
       "role": "Dono do motel",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -18279,17 +18370,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "l": {
       "name": "Lupe",
       "role": "Mecânica",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -18945,17 +19039,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "h": {
       "name": "Hank",
       "role": "Músico de estrada",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -19624,17 +19721,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "k": {
       "name": "Ranger June",
       "role": "Guarda do parque",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -20280,17 +20380,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "o": {
       "name": "Earl",
       "role": "Dono do posto",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -20981,22 +21084,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rafa",
       "role": "Seu primo de Chicago",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "s": {
       "name": "Sal",
       "role": "Dona da loja de iscas",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Frank",
       "role": "Seu avô, numa fita de 1974",
-      "side": "center"
+      "side": "center",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -21818,17 +21925,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Tasha",
       "role": "Sua colega de suíte",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "m": {
       "name": "Miles",
       "role": "Vizinho do outro lado do corredor",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -22433,17 +22543,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Mr. Doyle",
       "role": "Secretário acadêmico",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "g": {
       "name": "Gus",
       "role": "Estudante na fila",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -22996,27 +23109,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "w": {
       "name": "Professor Okafor",
       "role": "Professora de Cities and People",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Colega de grupo, a organizada",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "g": {
       "name": "Gus",
       "role": "Colega de grupo, o piadista",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "m": {
       "name": "Miles",
       "role": "Colega de grupo e vizinho",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -23682,22 +23800,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "r": {
       "name": "Rosa",
       "role": "Funcionária do refeitório",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Colega de grupo, a organizada",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "g": {
       "name": "Gus",
       "role": "Colega de grupo, o piadista",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -24344,22 +24466,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Tasha",
       "role": "Sua colega de suíte, locutora",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "m": {
       "name": "Miles",
       "role": "Colega de grupo, técnico de som",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "g": {
       "name": "Gus",
       "role": "Colega de grupo, ao telefone",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -25028,22 +25154,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "f": {
       "name": "Ms. Finch",
       "role": "Bibliotecária",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Colega de grupo, a organizada",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "g": {
       "name": "Gus",
       "role": "Colega de grupo, o piadista",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -25712,22 +25842,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Tasha",
       "role": "Sua colega de suíte",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "r": {
       "name": "Rosa",
       "role": "Funcionária do refeitório",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "m": {
       "name": "Miles",
       "role": "Colega de grupo desaparecido",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -26424,32 +26558,38 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Colega de grupo, a organizada",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "g": {
       "name": "Gus",
       "role": "Colega de grupo, o piadista",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "w": {
       "name": "Professor Okafor",
       "role": "Professora de Cities and People",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "m": {
       "name": "Miles",
       "role": "Colega de grupo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "r": {
       "name": "Rosa",
       "role": "Funcionária do refeitório",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -27302,17 +27442,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Mei",
       "role": "Programadora, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -28023,17 +28166,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Enfermeira, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -28610,17 +28756,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "m": {
       "name": "Mei",
       "role": "Programadora, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -29233,12 +29382,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -29837,27 +29988,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Mei",
       "role": "Programadora, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Enfermeira, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "o": {
       "name": "Mrs. Okafor",
       "role": "Vizinha do 3B",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -30489,12 +30645,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "o": {
       "name": "Mrs. Okafor",
       "role": "Vizinha do 3B",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -31035,22 +31193,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "w": {
       "name": "Mr. Whitaker",
       "role": "Senhorio, dono do apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Enfermeira, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -31664,32 +31826,38 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Mei",
       "role": "Programadora, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Enfermeira, colega de apartamento",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Callum",
       "role": "Estudante de música, colega de apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "w": {
       "name": "Mr. Whitaker",
       "role": "Senhorio, dono do apartamento",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "o": {
       "name": "Mrs. Okafor",
       "role": "Vizinha do 3B",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -32515,22 +32683,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dot",
       "role": "Passageira da cabine oito",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "j": {
       "name": "Jamie",
       "role": "Estudante de violino",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -33139,27 +33311,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dot",
       "role": "Passageira da cabine oito",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "l": {
       "name": "Mr. Lang",
       "role": "Colecionador de instrumentos",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "c": {
       "name": "Clara",
       "role": "Violinista famosa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -33804,22 +33981,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "o": {
       "name": "Oliver",
       "role": "Assistente da Clara",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "c": {
       "name": "Clara",
       "role": "Violinista famosa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -34461,17 +34642,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "l": {
       "name": "Mr. Lang",
       "role": "Colecionador de instrumentos",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -35034,17 +35218,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Dot",
       "role": "Passageira da cabine oito",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "j": {
       "name": "Jamie",
       "role": "Estudante de violino",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -35617,17 +35804,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "j": {
       "name": "Jamie",
       "role": "Estudante de violino",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -36241,17 +36431,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "o": {
       "name": "Oliver",
       "role": "Assistente da Clara",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -36798,37 +36991,44 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Moira",
       "role": "Chefe de trem",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dot",
       "role": "Passageira da cabine oito",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "o": {
       "name": "Oliver",
       "role": "Assistente da Clara",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "c": {
       "name": "Clara",
       "role": "Violinista famosa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "l": {
       "name": "Mr. Lang",
       "role": "Colecionador de instrumentos",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "j": {
       "name": "Jamie",
       "role": "Estudante de violino",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -37702,22 +37902,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "f": {
       "name": "Fergus",
       "role": "Pai do noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "j": {
       "name": "Julia",
       "role": "A noiva, sua melhor amiga",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Declan",
       "role": "Irmão do noivo e padrinho",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -38315,17 +38519,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Declan",
       "role": "Irmão do noivo e padrinho",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "g": {
       "name": "Granny Nora",
       "role": "Avó do noivo",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -38868,22 +39075,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "f": {
       "name": "Fergus",
       "role": "Pai do noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "m": {
       "name": "Marta",
       "role": "Mãe da noiva",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Paulo",
       "role": "Pai da noiva",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -39489,22 +39700,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "o": {
       "name": "Orla",
       "role": "Gerente de Glenbeg House",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "k": {
       "name": "Mick",
       "role": "Entregador da confeitaria",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "m": {
       "name": "Marta",
       "role": "Mãe da noiva",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -40130,22 +40345,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Conor",
       "role": "O noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "j": {
       "name": "Julia",
       "role": "A noiva, sua melhor amiga",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "f": {
       "name": "Fergus",
       "role": "Pai do noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -40747,17 +40966,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "g": {
       "name": "Granny Nora",
       "role": "Avó do noivo",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Declan",
       "role": "Irmão do noivo e padrinho",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -41380,32 +41602,38 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "o": {
       "name": "Orla",
       "role": "Gerente de Glenbeg House",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "f": {
       "name": "Fergus",
       "role": "Pai do noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Paulo",
       "role": "Pai da noiva",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "j": {
       "name": "Julia",
       "role": "A noiva, sua melhor amiga",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "m": {
       "name": "Marta",
       "role": "Mãe da noiva",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -42042,42 +42270,50 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Declan",
       "role": "Irmão do noivo e padrinho",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "g": {
       "name": "Granny Nora",
       "role": "Avó do noivo",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Paulo",
       "role": "Pai da noiva",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "j": {
       "name": "Julia",
       "role": "A noiva, sua melhor amiga",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "f": {
       "name": "Fergus",
       "role": "Pai do noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "c": {
       "name": "Conor",
       "role": "O noivo",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "m": {
       "name": "Marta",
       "role": "Mãe da noiva",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -43020,22 +43256,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Toby",
       "role": "Assistente de produção",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "s": {
       "name": "Stella",
       "role": "Apresentadora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "g": {
       "name": "Morag",
       "role": "Participante, avó escocesa",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -43679,27 +43919,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "g": {
       "name": "Morag",
       "role": "Participante, avó escocesa",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "s": {
       "name": "Stella",
       "role": "Apresentadora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "t": {
       "name": "Toby",
       "role": "Assistente de produção",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -44330,27 +44575,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "v": {
       "name": "Victor",
       "role": "Jurado do programa",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "s": {
       "name": "Stella",
       "role": "Apresentadora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Nina",
       "role": "Participante, estudante",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -44987,27 +45237,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "s": {
       "name": "Stella",
       "role": "Apresentadora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "p": {
       "name": "Nina",
       "role": "Participante, estudante",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "t": {
       "name": "Toby",
       "role": "Assistente de produção",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -45623,22 +45878,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "g": {
       "name": "Morag",
       "role": "Participante, avó escocesa",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Nina",
       "role": "Participante, estudante",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -46279,17 +46538,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "t": {
       "name": "Toby",
       "role": "Assistente de produção",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -46888,27 +47150,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "s": {
       "name": "Stella",
       "role": "Apresentadora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "g": {
       "name": "Morag",
       "role": "Participante, avó escocesa",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "v": {
       "name": "Victor",
       "role": "Jurado do programa",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -47538,37 +47805,44 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Dee",
       "role": "Produtora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "c": {
       "name": "Rupert",
       "role": "Participante, dono de restaurante",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "t": {
       "name": "Toby",
       "role": "Assistente de produção",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "v": {
       "name": "Victor",
       "role": "Jurado do programa",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "g": {
       "name": "Morag",
       "role": "Participante, avó escocesa",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "s": {
       "name": "Stella",
       "role": "Apresentadora do programa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -48356,22 +48630,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "h": {
       "name": "Helen",
       "role": "Fundadora e chefe da Kettle",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dylan",
       "role": "Vendas",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Designer",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -49013,27 +49291,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Tom",
       "role": "Engenheiro",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "h": {
       "name": "Helen",
       "role": "Fundadora e chefe da Kettle",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dylan",
       "role": "Vendas",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Designer",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -49689,27 +49972,32 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "h": {
       "name": "Helen",
       "role": "Fundadora e chefe da Kettle",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "t": {
       "name": "Tom",
       "role": "Engenheiro",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "d": {
       "name": "Dylan",
       "role": "Vendas",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Designer",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -50346,17 +50634,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "b": {
       "name": "Nadia",
       "role": "Barista do Bean There",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dylan",
       "role": "Vendas",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      }
     },
     "start": "n1",
@@ -50968,22 +51259,26 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "t": {
       "name": "Tom",
       "role": "Engenheiro",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "h": {
       "name": "Helen",
       "role": "Fundadora e chefe da Kettle",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "p": {
       "name": "Priya",
       "role": "Designer",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -51657,17 +51952,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Dylan",
       "role": "Vendas",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "g": {
       "name": "Greta",
       "role": "Dona das padarias Crumb",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -52344,17 +52642,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "w": {
       "name": "Winston",
       "role": "Porteiro da noite",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Designer",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -52937,37 +53238,44 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "h": {
       "name": "Helen",
       "role": "Fundadora e chefe da Kettle",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "t": {
       "name": "Tom",
       "role": "Engenheiro",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "g": {
       "name": "Greta",
       "role": "Dona das padarias Crumb",
-      "side": "left"
+      "side": "left",
+      "gender": "f"
      },
      "d": {
       "name": "Dylan",
       "role": "Vendas",
-      "side": "right"
+      "side": "right",
+      "gender": "m"
      },
      "p": {
       "name": "Priya",
       "role": "Designer",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "a": {
       "name": "Amara Cole",
       "role": "Investidora",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -53845,17 +54153,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Captain Reid",
       "role": "Capitão da balsa",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "i": {
       "name": "Isla",
       "role": "Tripulante da balsa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -54436,12 +54747,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Morag",
       "role": "Dona da pousada",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -54988,17 +55301,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Duncan",
       "role": "Pescador",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "i": {
       "name": "Isla",
       "role": "Filha do Duncan, tripulante da balsa",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -55580,12 +55896,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "i": {
       "name": "Isla",
       "role": "Tripulante da balsa, filha do Duncan",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -56134,12 +56452,14 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "p": {
       "name": "Priya Nair",
       "role": "Funcionária do departamento de transportes",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -56820,17 +57140,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "d": {
       "name": "Duncan",
       "role": "Pescador",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "m": {
       "name": "Morag",
       "role": "Dona da pousada",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -57517,17 +57840,20 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "c": {
       "name": "Captain Reid",
       "role": "Capitão da balsa",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "p": {
       "name": "Priya Nair",
       "role": "Funcionária do departamento de transportes",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",
@@ -58202,32 +58528,38 @@ export const TALK_SEASONS: TalkTownSeason[] = [
      "n": {
       "name": "Narrator",
       "role": "Narrador",
-      "side": "center"
+      "side": "center",
+      "gender": "f"
      },
      "m": {
       "name": "Morag",
       "role": "Dona da pousada",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "d": {
       "name": "Duncan",
       "role": "Pescador",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "i": {
       "name": "Isla",
       "role": "Tripulante da balsa, filha do Duncan",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      },
      "c": {
       "name": "Captain Reid",
       "role": "Capitão da balsa",
-      "side": "left"
+      "side": "left",
+      "gender": "m"
      },
      "p": {
       "name": "Priya Nair",
       "role": "Funcionária do departamento de transportes",
-      "side": "right"
+      "side": "right",
+      "gender": "f"
      }
     },
     "start": "n1",

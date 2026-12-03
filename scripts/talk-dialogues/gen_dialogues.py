@@ -203,7 +203,8 @@ def build(d, prefix, known_flags=None, clues=None):
 
     res = {
         "slug": slug, "title": d["title"], "level": d["level"], "description": d["description"], "intro": d["intro"],
-        "cast": {k: {"name": v[0], "role": v[1], **({"side": v[3]} if len(v) > 3 else {})} for k, v in cast.items()},
+        # gender: só para o desenho do personagem no palco (vem da voz: af_/bf_ = feminina)
+        "cast": {k: {"name": v[0], "role": v[1], **({"side": v[3]} if len(v) > 3 else {}), "gender": "f" if v[2][1] == "f" else "m"} for k, v in cast.items()},
         "start": start, "decisions": [lo, hi], "nodes": out, "nudges": nudges,
     }
     for extra in ("ambience", "place", "placeLabel", "time", "episode"):

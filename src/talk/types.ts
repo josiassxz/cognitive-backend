@@ -43,7 +43,7 @@ export type TalkDialogueDef = {
   level: string;
   description: string;
   intro: string;
-  cast: Record<string, { name: string; role: string; side?: string }>;
+  cast: Record<string, { name: string; role: string; side?: string; gender?: 'f' | 'm' }>;
   start: string;
   /** Mínimo e máximo de perguntas num caminho do início ao fim. */
   decisions: [number, number];
